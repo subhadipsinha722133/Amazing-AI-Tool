@@ -54,6 +54,7 @@ ___
 ### Graphic Design 🎨
 - [Canva Magic Studio](https://www.canva.com/magic-studio/) - Design AI 🖌️
 - [Looka](https://looka.com) - Logo and brand AI 🏢
+- [LandscapioAI](https://www.landscapioai.com/) - AI landscape design generator with cost estimates 🌿
 
 ### App Builders & Coding Tools 💻
 - [Lovable](https://lovable.dev) - AI app development ❤️
