@@ -59,6 +59,9 @@ ___
 - [Lovable](https://lovable.dev) - AI app development ❤️
 - [Cursor](https://cursor.sh) - AI code editor ⌨️
 
+### Testing & QA 🧪
+- [Agent QA](https://github.com/vostride/agent-qa) - Natural-language regression testing for web, Android, and iOS
+
 ### Knowledge Management 📚
 - [Notion Q&A](https://www.notion.com) - AI knowledge base 🗃️
 - [Guru](https://www.getguru.com) - Company knowledge AI 👨‍💼
@@ -118,4 +121,3 @@ Made with ❤️ and 🤖
 *Keep innovating! 🚀*
 
 </div>
-
