@@ -79,6 +79,7 @@ ___
 ### Resume Builders 📄
 - [Teal](https://www.tealhq.com) - AI resume builder 🦆
 - [Kickresume](https://www.kickresume.com) - Resume creation AI 👔
+- [ResumeAI](https://withresumeai.com/) - Free ATS resume checker (3/day anonymous, 10/day free account) 🧾
 
 ### Voice Generation 🗣️
 - [ElevenLabs](https://elevenlabs.io) - Voice AI 🎙️
