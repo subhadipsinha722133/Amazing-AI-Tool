@@ -87,6 +87,7 @@ ___
 ### Music Generation 🎵
 - [Suno](https://suno.com) - AI music creation 🎶
 - [Udio](https://udio.com) - Music generation AI 🎧
+- [ACE Music MCP](https://github.com/AceDataCloud/AceMusicMCP) - Generate songs from a brief or lyrics and save the task ID for later retrieval (metered API) 🎵
 
 ### Marketing 📢
 - [AdCreative](https://www.adcreative.ai) - Advertising AI 📈
