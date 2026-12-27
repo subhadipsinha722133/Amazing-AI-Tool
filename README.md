@@ -24,6 +24,7 @@ ___
 - [Synthesia](https://www.synthesia.io) - AI video generation platform 🎬
 - [Google Veo](https://veo.google.com) - Google's video AI 🎞️
 - [OpusClip](https://www.opusclip.com) - Video clipping AI ✂️
+- [LobbyClip](https://www.lobbyclip.com/) - Two-photo duo video creation for friends, couples and pets; paid.
 
 ### Image Generation 🎨
 - [Nano Banana](https://nanobanana.ai) - Creative image generation 🍌
